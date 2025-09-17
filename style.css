@@ -1,0 +1,95 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fdf8f5;
+  color: #333;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background-color: orange;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Testimonials */
+.testimonials {
+  background-color: #fff4e6;
+  padding: 20px;
+  margin: 30px 0;
+  border-radius: 6px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.testimonials h3 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.testimonials ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #ffe0b3;
+  padding: 15px;
+  font-size: 14px;
+  color: #444;
+}
